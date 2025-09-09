@@ -1,0 +1,13 @@
+
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.pth
+*.ckpt
+dist/
+build/
+*.egg-info/
+runs/
+outputs/
+.cache/
